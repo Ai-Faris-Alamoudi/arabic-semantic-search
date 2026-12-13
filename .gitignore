@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Large data and generated artifacts (reproduced by the notebooks)
+data/
+artifacts/
+
+# Jupyter / Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets
+.env
+
+# Local project notes and settings for Claude (not published)
+CLAUDE.md
+.claude/
